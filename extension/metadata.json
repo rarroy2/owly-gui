@@ -1,0 +1,14 @@
+{
+    "uuid": "owly-gui@rarroy2.github.io",
+    "name": "Owly AirDrop",
+    "description": "Añade un botón de Owly a Quick Settings para abrir la ventana de AirDrop.",
+    "shell-version": [
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50"
+    ],
+    "url": "https://github.com/rarroy2/owly-gui"
+}

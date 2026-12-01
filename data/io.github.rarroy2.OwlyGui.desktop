@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Owly
+Comment=AirDrop para Linux: enviar y recibir archivos con un iPhone
+Exec=owly-gui
+Icon=io.github.rarroy2.OwlyGui
+Terminal=false
+Type=Application
+Categories=Network;FileTransfer;
+StartupNotify=true
+StartupWMClass=io.github.rarroy2.OwlyGui
+X-GNOME-UsesNotifications=true

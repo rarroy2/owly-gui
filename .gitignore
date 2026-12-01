@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+dist/
+build/
+*.rpm
+*.egg-info/
+.pytest_cache/
+.ruff_cache/

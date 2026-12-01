@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.rarroy2.OwlyGui</id>
+  <name>Owly</name>
+  <summary>AirDrop para Linux</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>
+      Owly abre una ventana pequeña para enviar y recibir archivos entre un
+      iPhone y un portátil Linux mediante AirDrop. Usa el comando owly
+      instalado y su servicio owlyd; no modifica ninguno de los dos.
+    </p>
+    <p>
+      La radio se enciende al abrir la ventana y se apaga al cerrarla. En las
+      tarjetas que funcionan en modo exclusivo, la Wi-Fi se desconecta
+      mientras la radio está activa.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.rarroy2.OwlyGui.desktop</launchable>
+  <url type="homepage">https://github.com/rarroy2/owly-gui</url>
+  <developer_name>Raúl Arroyo</developer_name>
+  <releases>
+    <release version="0.1.0" date="2026-12-01"/>
+  </releases>
+</component>
