@@ -102,6 +102,9 @@ owly-gui (GTK4 + libadwaita)
   política polkit de owly permite a un usuario local activo usar la radio.
 - El receptor se inicia automáticamente cuando la radio está lista, para que
   puedas recibir aunque estés en la pestaña Enviar.
+- Todos los procesos hijos usan `PR_SET_PDEATHSIG`: si la ventana se cierra,
+  se cae o se mata, `owly radio up`, `browse` y `receive` reciben `SIGTERM` y
+  la radio se libera sin dejar la Wi-Fi caída.
 
 ## Desarrollo
 

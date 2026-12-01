@@ -2,9 +2,6 @@
 
 from __future__ import annotations
 
-import ctypes
-import os
-import signal
 import subprocess
 import threading
 from typing import Callable, Optional
@@ -12,23 +9,8 @@ from typing import Callable, Optional
 from gi.repository import GLib, GObject
 
 from . import wifi
+from .proc import pdeathsig
 from .readers import LineReader
-
-_PR_SET_PDEATHSIG = 1
-
-try:
-    _LIBC = ctypes.CDLL("libc.so.6", use_errno=True)
-except OSError:  # pragma: no cover - Linux is the target
-    _LIBC = None
-
-
-def _pdeathsig() -> None:
-    """Ask the kernel to SIGTERM this child if the GUI dies."""
-
-    if _LIBC is not None:
-        _LIBC.prctl(_PR_SET_PDEATHSIG, signal.SIGTERM)
-    if os.getppid() == 1:
-        os._exit(1)
 
 
 class RadioManager(GObject.Object):
@@ -76,7 +58,7 @@ class RadioManager(GObject.Object):
                     stdout=subprocess.PIPE,
                     stderr=subprocess.PIPE,
                     bufsize=0,
-                    preexec_fn=_pdeathsig,
+                    preexec_fn=pdeathsig,
                 )
             except OSError as error:
                 self._proc = None

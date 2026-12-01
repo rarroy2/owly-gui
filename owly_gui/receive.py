@@ -12,6 +12,7 @@ from typing import Optional
 from gi.repository import GLib, GObject
 
 from . import parse
+from .proc import pdeathsig
 from .readers import LineReader, PromptReader
 
 _FALLBACK_MS = 450
@@ -74,6 +75,7 @@ class Receiver(GObject.Object):
                 stdout=subprocess.PIPE,
                 stderr=subprocess.PIPE,
                 bufsize=0,
+                preexec_fn=pdeathsig,
             )
         except OSError as error:
             self._proc = None

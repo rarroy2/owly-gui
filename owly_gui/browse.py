@@ -9,6 +9,7 @@ from typing import Optional
 from gi.repository import GLib, GObject
 
 from . import parse
+from .proc import pdeathsig
 from .readers import LineReader
 
 
@@ -40,6 +41,7 @@ class Browser(GObject.Object):
                 stdout=subprocess.PIPE,
                 stderr=subprocess.PIPE,
                 bufsize=0,
+                preexec_fn=pdeathsig,
             )
         except OSError as error:
             GLib.idle_add(self._emit_warning, f"No se pudo ejecutar owly browse: {error}")
