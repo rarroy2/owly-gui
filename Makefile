@@ -1,7 +1,7 @@
 # owly-gui - development and packaging targets
 
 SHELL := /bin/bash
-VERSION := 0.1.0
+VERSION := 0.1.1
 EXT_UUID := owly-gui@rarroy2.github.io
 PYTHON ?= python3
 RPMTOP := $(CURDIR)/dist/rpmbuild

@@ -21,6 +21,7 @@
   <url type="homepage">https://github.com/rarroy2/owly-gui</url>
   <developer_name>Raúl Arroyo</developer_name>
   <releases>
+    <release version="0.1.1" date="2026-12-06"/>
     <release version="0.1.0" date="2026-12-01"/>
   </releases>
 </component>

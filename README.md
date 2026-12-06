@@ -17,7 +17,7 @@ y su servicio `owlyd`.
 
 ## Requisitos
 
-- Fedora con GNOME Shell 45–50 (probado en GNOME 50).
+- Fedora con GNOME Shell 45–51 (probado en GNOME 51.1).
 - `owly` 0.4.3 o posterior, con `owlyd` funcionando.
 - Python 3 con PyGObject, GTK 4 y libadwaita.
 

@@ -2,7 +2,7 @@
 %global ext_uuid owly-gui@rarroy2.github.io
 
 Name:           owly-gui
-Version:        0.1.0
+Version:        0.1.1
 Release:        1%{?dist}
 Summary:        Ventana GNOME para enviar y recibir archivos con AirDrop
 
@@ -88,5 +88,8 @@ fi
 %{_datadir}/gnome-shell/extensions/%{ext_uuid}
 
 %changelog
+* Sun Dec 06 2026 Raúl Arroyo <raul.arroyo3@alu.uclm.es> - 0.1.1-1
+- Soporte para GNOME Shell 51.
+
 * Tue Dec 01 2026 Raúl Arroyo <raul.arroyo3@alu.uclm.es> - 0.1.0-1
 - Primera versión: radio al abrir/cerrar, envío, recepción y extensión GNOME.
